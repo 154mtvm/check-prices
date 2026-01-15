@@ -1,0 +1,23 @@
+# Web framework
+Flask==2.3.3
+Jinja2==3.1.2
+
+# Database
+SQLAlchemy==1.4.53
+alembic==1.12.1
+psycopg2-binary==2.9.9
+
+# Parsing
+beautifulsoup4==4.12.2
+requests==2.31.0
+
+# Scheduling
+APScheduler==3.10.4
+
+# Testing
+pytest==7.4.3
+hypothesis==6.88.1
+
+# Utilities
+python-dotenv==1.0.0
+click==8.1.7
